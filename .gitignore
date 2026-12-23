@@ -5,6 +5,7 @@ __pycache__/
 
 # Arquivos temporários e zips
 *.zip
+model/model_xgb_tuned.pkl
 
 # Dados brutos pesados (não necessários para a API em produção)
 train.csv

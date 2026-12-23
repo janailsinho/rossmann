@@ -1,7 +1,8 @@
+import gc
 import os
-import pickle
 
 import pandas as pd
+import xgboost as xgb
 from flask import Flask, Response, jsonify, request
 
 from Rossmann import Rossmann
@@ -9,11 +10,12 @@ from Rossmann import Rossmann
 # Caminho base do projeto
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
-# Carrega o modelo treinado
-MODEL_PATH = os.path.join(BASE_DIR, 'model', 'model_xgb_tuned.pkl')
-model = pickle.load(open(MODEL_PATH, 'rb'))
-if hasattr(model, 'set_params'):
-    model.set_params(device='cpu')
+# Carrega o modelo no formato nativo .ubj (muito menos RAM que pickle.load)
+MODEL_PATH = os.path.join(BASE_DIR, 'model', 'model_xgb_tuned.ubj')
+model = xgb.XGBRegressor()
+model.load_model(MODEL_PATH)
+model.set_params(device='cpu')
+gc.collect()
 
 # Inicializa a API Flask
 app = Flask(__name__)
