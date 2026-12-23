@@ -1,6 +1,6 @@
 # Rossmann Sales Prediction
 
-Previsão de vendas diárias para as lojas da rede **Rossmann** nas próximas **6 semanas**, seguindo o ciclo **CRISP-DS** de ponta a ponta — desde a limpeza e exploração dos dados até o **deploy em produção na nuvem (Render)** e um **bot no Telegram**.
+Previsão de vendas diárias para as lojas da rede **Rossmann** nas próximas **6 semanas**, cobrindo o fluxo completo de Ciência de Dados — desde a limpeza e exploração dos dados até o **deploy em produção na nuvem (Render)** e um **bot no Telegram**.
 
 ---
 
@@ -26,7 +26,7 @@ flowchart LR
 
 ---
 
-## Metodologia (Ciclo CRISP-DS)
+## Metodologia
 
 Todo o desenvolvimento exploratório e de modelagem está documentado em [`rossmann.ipynb`](rossmann.ipynb):
 
@@ -156,7 +156,7 @@ rossmann/
 ├── Rossmann.py                          # Pipeline de limpeza, FE, encoding e predição
 ├── rossmann_bot.py                      # Bot do Telegram (polling -> API Render)
 ├── test_api.py                          # Script de teste da API
-├── rossmann.ipynb                       # Notebook completo (ciclo CRISP-DS)
+├── rossmann.ipynb                       # Notebook completo de análise e modelagem
 ├── Procfile                             # Comando de inicialização para nuvem
 ├── requirements.txt                     # Dependências (com xgboost-cpu)
 └── README.md
