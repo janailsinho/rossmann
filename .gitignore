@@ -1,0 +1,13 @@
+# Ambiente virtual e cache Python
+.venv/
+__pycache__/
+*.pyc
+
+# Arquivos temporários e zips
+*.zip
+
+# Dados brutos pesados (não necessários para a API em produção)
+train.csv
+test.csv
+store.csv
+imagem.png
