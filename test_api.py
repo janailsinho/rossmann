@@ -3,8 +3,8 @@ import json
 import pandas as pd
 import requests
 
-# URL da API local (Handler.py)
-URL = 'http://127.0.0.1:5000/rossmann/predict'
+# URL da API em produção (Render)
+URL = 'https://rossmann-sales-api-7g05.onrender.com/rossmann/predict'
 
 # Carrega dados de teste e cadastro das lojas
 df_test_raw = pd.read_csv('test.csv', low_memory=False)
